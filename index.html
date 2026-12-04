@@ -342,6 +342,52 @@
             </div>
 
             <div class="section-header subsection-header">
+                <h3 class="section-title">MCP Servers</h3>
+                <p class="section-subtitle">Giving AI clients real tools: small, scoped toolsets that are safe to hand to a model</p>
+            </div>
+
+            <div class="expertise-grid">
+                <div class="expertise-card">
+                    <div class="card-header">
+                        <div class="card-icon">🏠</div>
+                        <h3>Homelab MCP</h3>
+                    </div>
+                    <p>One server that lets AI chat clients run my home infrastructure: add movies, shows and music, check downloads, manage Plex playlists, pause a device's internet through ParentGate, and deploy Docker services behind the reverse proxy. 44 tools on two endpoints, over Streamable HTTP with key-based auth.</p>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Streamable HTTP</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">9 Integrations</span>
+                    </div>
+                </div>
+                <div class="expertise-card">
+                    <div class="card-header">
+                        <div class="card-icon">🔐</div>
+                        <h3>Enterprise MCP</h3>
+                    </div>
+                    <p>Business tools offered to Claude through a public MCP server secured with OAuth 2.1 and Okta SSO, with roles mapped from identity-provider groups and every call written to an audit log. The same tools power a Slack agent that sees only the handful it needs.</p>
+                    <div class="skill-tags">
+                        <span class="skill-tag">OAuth 2.1</span>
+                        <span class="skill-tag">Okta SSO</span>
+                        <span class="skill-tag">Role-Based Access</span>
+                        <span class="skill-tag">Audit Logging</span>
+                    </div>
+                </div>
+                <div class="expertise-card">
+                    <div class="card-header">
+                        <div class="card-icon">🧭</div>
+                        <h3>How I Build Them</h3>
+                    </div>
+                    <p>A few well-chosen tools instead of one per API endpoint, so the model picks the right one. Search first, then act on the exact item the user chose. Guards against destructive or self-modifying calls, secrets only in the environment, and each client limited to the smallest toolset that does the job.</p>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Tool Design</span>
+                        <span class="skill-tag">Least Privilege</span>
+                        <span class="skill-tag">Human in the Loop</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-header subsection-header">
                 <h3 class="section-title">Agent Orchestration</h3>
                 <p class="section-subtitle">Behind the scenes of a distributed AI team — how a layered org chart turns one prompt into a shipped result</p>
             </div>
