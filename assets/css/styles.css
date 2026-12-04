@@ -1939,3 +1939,9 @@ section {
         pointer-events: auto;
     }
 }
+
+/* Keep card content inside the card when tag labels are long */
+.passion-project-card {
+    grid-template-columns: minmax(0, 1fr);
+}
+
